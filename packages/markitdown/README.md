@@ -42,6 +42,22 @@ result = md.convert("test.xlsx")
 print(result.text_content)
 ```
 
+### Web Upload (PDF)
+
+Install with the web extra:
+
+```bash
+pip install -e packages/markitdown[web,pdf]
+```
+
+Run the local web uploader:
+
+```bash
+markitdown-web
+```
+
+Then open <http://127.0.0.1:8080>, upload a `.pdf`, and it downloads the converted Markdown as a `.md` file (or you can uncheck download to view inline text).
+
 ### More Information
 
 For more information, and full documentation, see the project [README.md](https://github.com/microsoft/markitdown) on GitHub.
